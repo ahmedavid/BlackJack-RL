@@ -1,0 +1,68 @@
+[2026-03-20 09:53:05] Training started: agent=QLearningAgent
+[2026-03-20 09:53:05] Config: episodes=500000, epsilon=1.0->0.01, lr=0.01
+[2026-03-20 09:53:12] Episode    50000: avg_reward=-0.0363, win_rate=0.430, epsilon=0.8350, Q_size=1152, elapsed=7s
+[2026-03-20 09:53:18] Episode   100000: avg_reward=-0.0315, win_rate=0.428, epsilon=0.6700, Q_size=1152, elapsed=13s
+[2026-03-20 09:53:25] Episode   150000: avg_reward=-0.0106, win_rate=0.437, epsilon=0.5050, Q_size=1152, elapsed=20s
+[2026-03-20 09:53:32] Episode   200000: avg_reward=-0.0071, win_rate=0.435, epsilon=0.3400, Q_size=1152, elapsed=27s
+[2026-03-20 09:53:39] Episode   250000: avg_reward=-0.0218, win_rate=0.427, epsilon=0.1750, Q_size=1152, elapsed=34s
+[2026-03-20 09:53:46] Episode   300000: avg_reward=-0.0184, win_rate=0.432, epsilon=0.0100, Q_size=1152, elapsed=41s
+[2026-03-20 09:53:54] Episode   350000: avg_reward=-0.0229, win_rate=0.427, epsilon=0.0100, Q_size=1154, elapsed=49s
+[2026-03-20 09:54:02] Episode   400000: avg_reward=-0.0214, win_rate=0.429, epsilon=0.0100, Q_size=1154, elapsed=57s
+[2026-03-20 09:54:10] Episode   450000: avg_reward=-0.0126, win_rate=0.433, epsilon=0.0100, Q_size=1156, elapsed=65s
+[2026-03-20 09:54:19] Episode   500000: avg_reward=-0.0198, win_rate=0.430, epsilon=0.0100, Q_size=1156, elapsed=74s
+[2026-03-20 09:54:24] Training complete. Final: avg_reward=-0.0302, win_rate=0.425, total_time=79s
+
+
+=== LEARNED POLICY ===
+
+Hard Totals:
+       2    3    4    5    6    7    8    9   10    A
+-----------------------------------------------------
+   5 |   H   H   H   H   H   H   H   H   H   H
+   6 |   H   H   S   H   H   H   H   H   H   S
+   7 |   H   H   H   H   H   H   H   H   H   H
+   8 |   H   H   H   H   H   H   H   H   H   H
+   9 |   H   D   H   D   D   H   H   H   H   H
+  10 |   H   H   D   D   D   H   H   H   H   H
+  11 |   H   D   D   H   D   H   H   H   H   H
+  12 |   H   H   H   H   H   H   H   H   H   H
+  13 |   H   H   S   S   S   H   H   H   H   H
+  14 |   H   S   S   S   S   H   H   H   H   H
+  15 |   S   S   S   S   S   H   H   H   H   H
+  16 |   S   S   S   S   S   H   H   S   H   H
+  17 |   S   S   S   S   S   S   S   S   S   S
+  18 |   S   S   S   S   S   S   S   S   S   S
+  19 |   S   S   S   S   S   S   S   S   S   S
+  20 |   S   S   S   S   S   S   S   S   S   S
+  21 |   S   S   S   S   S   S   S   S   S   S
+
+Soft Totals:
+       2    3    4    5    6    7    8    9   10    A
+-----------------------------------------------------
+  13 |   H   H   H   H   D   H   H   H   H   H
+  14 |   H   H   H   H   H   H   H   H   H   H
+  15 |   H   H   H   H   H   H   H   H   H   H
+  16 |   H   H   H   H   D   H   H   H   H   H
+  17 |   H   D   D   D   H   H   H   H   H   H
+  18 |   D   S   S   D   S   S   S   H   H   S
+  19 |   S   S   S   S   S   S   S   S   S   S
+  20 |   S   S   S   S   S   S   S   S   S   S
+  21 |   S   S   S   S   S   S   S   S   S   S
+
+Basic Strategy Agreement: 96.2%
+  Hard: 94.7%
+  Soft: 98.9%
+
+Hard Differences:
+  Player 6 vs Dealer 4: stand (learned) vs hit (reference)
+  Player 6 vs Dealer 1: stand (learned) vs hit (reference)
+  Player 12 vs Dealer 4: hit (learned) vs stand (reference)
+  Player 12 vs Dealer 5: hit (learned) vs stand (reference)
+  Player 12 vs Dealer 6: hit (learned) vs stand (reference)
+  Player 13 vs Dealer 2: hit (learned) vs stand (reference)
+  Player 13 vs Dealer 3: hit (learned) vs stand (reference)
+  Player 14 vs Dealer 2: hit (learned) vs stand (reference)
+  Player 16 vs Dealer 9: stand (learned) vs hit (reference)
+
+Soft Differences:
+  Player 18 vs Dealer 1: stand (learned) vs hit (reference)

@@ -1,0 +1,106 @@
+[2026-03-20 09:51:58] Training started: agent=MonteCarloAgent
+[2026-03-20 09:51:58] Config: episodes=500000, epsilon=1.0->0.01, lr=0.01
+[2026-03-20 09:52:04] Episode    50000: avg_reward=-0.0787, win_rate=0.418, epsilon=0.8509, Q_size=1154, elapsed=6s
+[2026-03-20 09:52:10] Episode   100000: avg_reward=-0.0666, win_rate=0.417, epsilon=0.7010, Q_size=1154, elapsed=13s
+[2026-03-20 09:52:17] Episode   150000: avg_reward=-0.0527, win_rate=0.423, epsilon=0.5512, Q_size=1154, elapsed=19s
+[2026-03-20 09:52:23] Episode   200000: avg_reward=-0.0352, win_rate=0.428, epsilon=0.4015, Q_size=1154, elapsed=26s
+[2026-03-20 09:52:30] Episode   250000: avg_reward=-0.0273, win_rate=0.431, epsilon=0.2519, Q_size=1154, elapsed=32s
+[2026-03-20 09:52:36] Episode   300000: avg_reward=-0.0429, win_rate=0.424, epsilon=0.1022, Q_size=1154, elapsed=39s
+[2026-03-20 09:52:43] Episode   350000: avg_reward=-0.0285, win_rate=0.430, epsilon=0.0100, Q_size=1154, elapsed=45s
+[2026-03-20 09:52:49] Episode   400000: avg_reward=-0.0348, win_rate=0.429, epsilon=0.0100, Q_size=1154, elapsed=51s
+[2026-03-20 09:52:55] Episode   450000: avg_reward=-0.0434, win_rate=0.425, epsilon=0.0100, Q_size=1154, elapsed=57s
+[2026-03-20 09:53:01] Episode   500000: avg_reward=-0.0367, win_rate=0.427, epsilon=0.0100, Q_size=1154, elapsed=63s
+[2026-03-20 09:53:04] Training complete. Final: avg_reward=-0.0400, win_rate=0.426, total_time=66s
+
+
+=== LEARNED POLICY ===
+
+Hard Totals:
+       2    3    4    5    6    7    8    9   10    A
+-----------------------------------------------------
+   5 |   H   H   S   H   S   H   H   H   H   H
+   6 |   S   H   H   D   H   H   H   H   H   H
+   7 |   H   S   S   H   S   H   H   H   H   H
+   8 |   D   S   D   D   H   D   H   H   H   H
+   9 |   D   D   D   D   D   D   D   H   H   H
+  10 |   D   D   D   D   D   D   D   D   D   D
+  11 |   D   D   D   D   D   D   D   D   D   D
+  12 |   S   S   S   S   S   H   H   S   H   H
+  13 |   S   S   S   S   S   H   H   S   S   S
+  14 |   S   S   S   S   S   S   S   S   S   H
+  15 |   S   S   S   S   S   H   S   S   S   H
+  16 |   S   S   S   S   S   S   S   S   S   S
+  17 |   S   S   S   S   S   S   S   S   S   S
+  18 |   S   S   S   S   S   S   S   S   S   S
+  19 |   S   S   S   S   S   S   S   S   S   S
+  20 |   S   S   S   S   S   S   S   S   S   S
+  21 |   S   S   S   S   S   S   S   S   S   S
+
+Soft Totals:
+       2    3    4    5    6    7    8    9   10    A
+-----------------------------------------------------
+  13 |   D   H   S   D   H   H   D   H   H   H
+  14 |   H   H   D   H   H   H   H   H   H   H
+  15 |   H   H   D   D   D   H   H   H   H   H
+  16 |   H   D   D   D   H   H   D   H   H   H
+  17 |   S   D   D   H   D   S   H   D   H   H
+  18 |   S   D   S   S   S   S   S   D   S   S
+  19 |   S   S   S   D   S   S   S   S   S   S
+  20 |   S   S   S   S   S   S   S   S   S   S
+  21 |   S   S   S   S   S   S   S   S   S   S
+
+Basic Strategy Agreement: 81.5%
+  Hard: 79.4%
+  Soft: 85.6%
+
+Hard Differences:
+  Player 5 vs Dealer 4: stand (learned) vs hit (reference)
+  Player 5 vs Dealer 6: stand (learned) vs hit (reference)
+  Player 6 vs Dealer 2: stand (learned) vs hit (reference)
+  Player 6 vs Dealer 5: double (learned) vs hit (reference)
+  Player 7 vs Dealer 3: stand (learned) vs hit (reference)
+  Player 7 vs Dealer 4: stand (learned) vs hit (reference)
+  Player 7 vs Dealer 6: stand (learned) vs hit (reference)
+  Player 8 vs Dealer 2: double (learned) vs hit (reference)
+  Player 8 vs Dealer 3: stand (learned) vs hit (reference)
+  Player 8 vs Dealer 4: double (learned) vs hit (reference)
+  Player 8 vs Dealer 5: double (learned) vs hit (reference)
+  Player 8 vs Dealer 7: double (learned) vs hit (reference)
+  Player 9 vs Dealer 2: double (learned) vs hit (reference)
+  Player 9 vs Dealer 7: double (learned) vs hit (reference)
+  Player 9 vs Dealer 8: double (learned) vs hit (reference)
+  Player 10 vs Dealer 10: double (learned) vs hit (reference)
+  Player 10 vs Dealer 1: double (learned) vs hit (reference)
+  Player 12 vs Dealer 2: stand (learned) vs hit (reference)
+  Player 12 vs Dealer 3: stand (learned) vs hit (reference)
+  Player 12 vs Dealer 9: stand (learned) vs hit (reference)
+  Player 13 vs Dealer 9: stand (learned) vs hit (reference)
+  Player 13 vs Dealer 10: stand (learned) vs hit (reference)
+  Player 13 vs Dealer 1: stand (learned) vs hit (reference)
+  Player 14 vs Dealer 7: stand (learned) vs hit (reference)
+  Player 14 vs Dealer 8: stand (learned) vs hit (reference)
+  Player 14 vs Dealer 9: stand (learned) vs hit (reference)
+  Player 14 vs Dealer 10: stand (learned) vs hit (reference)
+  Player 15 vs Dealer 8: stand (learned) vs hit (reference)
+  Player 15 vs Dealer 9: stand (learned) vs hit (reference)
+  Player 15 vs Dealer 10: stand (learned) vs hit (reference)
+  Player 16 vs Dealer 7: stand (learned) vs hit (reference)
+  Player 16 vs Dealer 8: stand (learned) vs hit (reference)
+  Player 16 vs Dealer 9: stand (learned) vs hit (reference)
+  Player 16 vs Dealer 10: stand (learned) vs hit (reference)
+  Player 16 vs Dealer 1: stand (learned) vs hit (reference)
+
+Soft Differences:
+  Player 13 vs Dealer 2: double (learned) vs hit (reference)
+  Player 13 vs Dealer 4: stand (learned) vs hit (reference)
+  Player 13 vs Dealer 8: double (learned) vs hit (reference)
+  Player 14 vs Dealer 4: double (learned) vs hit (reference)
+  Player 16 vs Dealer 3: double (learned) vs hit (reference)
+  Player 16 vs Dealer 8: double (learned) vs hit (reference)
+  Player 17 vs Dealer 2: stand (learned) vs hit (reference)
+  Player 17 vs Dealer 7: stand (learned) vs hit (reference)
+  Player 17 vs Dealer 9: double (learned) vs hit (reference)
+  Player 18 vs Dealer 9: double (learned) vs hit (reference)
+  Player 18 vs Dealer 10: stand (learned) vs hit (reference)
+  Player 18 vs Dealer 1: stand (learned) vs hit (reference)
+  Player 19 vs Dealer 5: double (learned) vs stand (reference)

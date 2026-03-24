@@ -1,0 +1,54 @@
+[2026-03-20 09:57:26] Training started: agent=QLearningAgent
+[2026-03-20 09:57:26] Config: episodes=500000, epsilon=1.0->0.01, lr=0.01
+[2026-03-20 09:57:34] Episode    50000: avg_reward=-0.1854, win_rate=0.415, epsilon=0.8350, Q_size=15171, elapsed=8s
+[2026-03-20 09:57:43] Episode   100000: avg_reward=-0.1477, win_rate=0.419, epsilon=0.6700, Q_size=17460, elapsed=17s
+[2026-03-20 09:57:51] Episode   150000: avg_reward=-0.1074, win_rate=0.419, epsilon=0.5050, Q_size=18547, elapsed=25s
+[2026-03-20 09:57:59] Episode   200000: avg_reward=-0.0900, win_rate=0.424, epsilon=0.3400, Q_size=19317, elapsed=33s
+[2026-03-20 09:58:07] Episode   250000: avg_reward=-0.1013, win_rate=0.425, epsilon=0.1750, Q_size=19933, elapsed=41s
+[2026-03-20 09:58:16] Episode   300000: avg_reward=-0.0844, win_rate=0.424, epsilon=0.0100, Q_size=20388, elapsed=50s
+[2026-03-20 09:58:24] Episode   350000: avg_reward=-0.0863, win_rate=0.426, epsilon=0.0100, Q_size=20770, elapsed=58s
+[2026-03-20 09:58:33] Episode   400000: avg_reward=-0.0659, win_rate=0.428, epsilon=0.0100, Q_size=21035, elapsed=67s
+[2026-03-20 09:58:42] Episode   450000: avg_reward=-0.0735, win_rate=0.426, epsilon=0.0100, Q_size=21231, elapsed=76s
+[2026-03-20 09:58:51] Episode   500000: avg_reward=-0.0775, win_rate=0.422, epsilon=0.0100, Q_size=21429, elapsed=85s
+[2026-03-20 09:58:55] Training complete. Final: avg_reward=-0.0849, win_rate=0.423, total_time=89s
+
+
+=== LEARNED POLICY ===
+
+Hard Totals:
+       2    3    4    5    6    7    8    9   10    A
+-----------------------------------------------------
+   5 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+   6 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+   7 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+   8 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+   9 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  10 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  11 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  12 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  13 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  14 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  15 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  16 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  17 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  18 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  19 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  20 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  21 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+
+Soft Totals:
+       2    3    4    5    6    7    8    9   10    A
+-----------------------------------------------------
+  13 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  14 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  15 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  16 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  17 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  18 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  19 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  20 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+  21 |   ?   ?   ?   ?   ?   ?   ?   ?   ?   ?
+
+Basic Strategy Agreement: 0.0%
+  Hard: 0.0%
+  Soft: 0.0%
